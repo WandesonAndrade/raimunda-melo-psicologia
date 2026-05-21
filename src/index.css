@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Merriweather:wght@300;400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Merriweather", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #3a5a40;
+  --color-primary-light: #4f7356;
+  --color-secondary: #566342;
+  --color-secondary-light: #a3b18a;
+  --color-accent: #25D366;
+  --color-bg-base: #fdf9ef;
+  --color-bg-card: #f4f1de;
+  --color-text-dark: #1c1c16;
+  --color-text-muted: #5a625a;
+  --color-border-subtle: #dad7cd;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-base);
+    color: var(--color-text-dark);
+    font-family: var(--font-sans);
+  }
+  
+  h1, h2, h3, h4, .font-serif-clinical {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes slow-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+.breath-pulse {
+  animation: slow-pulse 8s ease-in-out infinite;
+}
+

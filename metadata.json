@@ -1,0 +1,6 @@
+{
+  "name": "Raimunda Melo - Psicóloga Clínica",
+  "description": "Espaço terapêutico acolhedor para psicoterapia clínica estruturada em TCC e Humanismo, sob condução da Dra. Raimunda Melo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
